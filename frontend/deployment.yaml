@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: hr.12w.ir/app/hive/frontend:latest 
+        image: hr.12w.ir/app/hive/frontend:latest
         ports:
         - containerPort: 8000
