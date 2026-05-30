@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hive-backend
+  namespace: hive
+  labels:
+    app: hive-backend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hive-backend
+  template:
+    metadata:
+      labels:
+        app: hive-backend
+    spec:
+      containers:
+      - name: backend
+        image: hr.12w.ir/app/hive/backend:latest 
+        ports:
+        - containerPort: 8080
+        env:
+        - name: PORT
+          value: "8080"

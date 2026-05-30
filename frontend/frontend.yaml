@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hive-frontend
+  namespace: hive
+  labels:
+    app: hive-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hive-frontend
+  template:
+    metadata:
+      labels:
+        app: hive-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: hr.12w.ir/app/hive/frontend:latest 
+        ports:
+        - containerPort: 8000
