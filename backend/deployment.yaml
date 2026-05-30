@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: hr.12w.ir/app/hive/backend:sha-ec3566e
+        image: hr.12w.ir/app/hive/backend:74db78e
         ports:
         - containerPort: 8080
         env:
