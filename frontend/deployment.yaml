@@ -15,8 +15,17 @@ spec:
       labels:
         app: hive-frontend
     spec:
+      imagePullSecrets:
+        - name: my-private-reg-cred
       containers:
-      - name: frontend
-        image: hr.12w.ir/app/hive/frontend:328cf87
-        ports:
-        - containerPort: 8000
+        - name: frontend
+          image: hr.12w.ir/app/hive/frontend:328cf87
+          ports:
+            - containerPort: 8000
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
