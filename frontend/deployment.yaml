@@ -19,7 +19,7 @@ spec:
         - name: my-private-reg-cred
       containers:
         - name: frontend
-          image: hr.12w.ir/app/hive/frontend:328cf87
+          image: hr.12w.ir/app/hive/frontend:d07c175d
           ports:
             - containerPort: 8000
           resources:
