@@ -19,7 +19,7 @@ spec:
         - name: my-private-reg-cred
       containers:
         - name: backend
-          image: hr.12w.ir/app/hive/backend:f8953bb1
+          image: hr.12w.ir/app/hive/backend:8ff8e5f
           ports:
             - containerPort: 8080
           env:
